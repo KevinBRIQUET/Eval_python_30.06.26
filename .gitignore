@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.venv/
+group_classes.db
+.pytest_cache/
+.agents/
+.codex/
+Evaluation - Cours collectifs.pdf
